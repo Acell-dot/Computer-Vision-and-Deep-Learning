@@ -1,0 +1,36 @@
+path: /home/adfa-viona/Downloads/YOLO/dataset_v1
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Blue 3
+  1: Blue 8
+  2: Blue D
+  3: Blue Left Arrow
+  4: Blue S
+  5: Blue X
+  6: Green 2
+  7: Green 7
+  8: Green C
+  9: Green H
+  10: Green Right Arrow
+  11: Green W
+  12: Red 4
+  13: Red 9
+  14: Red Arrow Down
+  15: Red E
+  16: Red T
+  17: Red Y
+  18: White 1
+  19: White 6
+  20: White Arrow Up
+  21: White B
+  22: White Bullseye
+  23: White G
+  24: White V
+  25: Yellow 5
+  26: Yellow A
+  27: Yellow Circle
+  28: Yellow F
+  29: Yellow U
+  30: Yellow Z

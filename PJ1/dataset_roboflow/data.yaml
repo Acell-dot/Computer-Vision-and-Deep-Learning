@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 31
+names: ['Blue 3', 'Blue 8', 'Blue D', 'Blue Left Arrow', 'Blue S', 'Blue X', 'Green 2', 'Green 7', 'Green C', 'Green H', 'Green Right Arrow', 'Green W', 'Red 4', 'Red 9', 'Red Arrow Down', 'Red E', 'Red T', 'Red Y', 'White 1', 'White 6', 'White Arrow Up', 'White B', 'White Bullseye', 'White G', 'White V', 'Yellow 5', 'Yellow A', 'Yellow Circle', 'Yellow F', 'Yellow U', 'Yellow Z']
+
+roboflow:
+  workspace: image-detection-obstn
+  project: image-detection-qixfs
+  version: 9
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/image-detection-obstn/image-detection-qixfs/dataset/9
